@@ -2,14 +2,17 @@
 
 Runnable Colab/Jupyter notebooks for GPU rentals (LoRA fine-tuning, PyTorch verification) and CloudGPU's OpenAI-compatible Model API on one prepaid balance.
 
-- Rent dedicated GPUs: [cloudgpu.app/rent-gpu](https://cloudgpu.app/rent-gpu?utm_source=github&utm_medium=github&utm_campaign=v4) (current pricing and per-minute or hourly billing rules on [/pricing](https://cloudgpu.app/pricing?utm_source=github&utm_medium=github&utm_campaign=v4), live availability on [/deploy](https://cloudgpu.app/deploy?utm_source=github&utm_medium=github&utm_campaign=v4))
+- Rent dedicated GPUs: [cloudgpu.app/rent-gpu](https://cloudgpu.app/rent-gpu?utm_source=github&utm_medium=github&utm_campaign=v4) (per-minute billing, 1-minute minimum, stops when destroyed — current pricing on [/pricing](https://cloudgpu.app/pricing?utm_source=github&utm_medium=github&utm_campaign=v4), live availability on [/deploy](https://cloudgpu.app/deploy?utm_source=github&utm_medium=github&utm_campaign=v4))
 - OpenAI-compatible Model API (`https://cloudgpu.app/v1`): [cloudgpu.app/api](https://cloudgpu.app/api?utm_source=github&utm_medium=github&utm_campaign=v4)
 - Dedicated LoRA fine-tuning GPUs: [cloudgpu.app/rent-gpu-for-lora-fine-tuning](https://cloudgpu.app/rent-gpu-for-lora-fine-tuning?utm_source=github&utm_medium=github&utm_campaign=v4)
+- Preconfigured templates: [ComfyUI](https://cloudgpu.app/templates/comfyui?utm_source=github&utm_medium=github&utm_campaign=v4) · [Ollama](https://cloudgpu.app/templates/ollama?utm_source=github&utm_medium=github&utm_campaign=v4) · [vLLM](https://cloudgpu.app/templates/vllm?utm_source=github&utm_medium=github&utm_campaign=v4)
 
 ## Notebooks
 
 | Notebook | What it covers | Launch |
 |---|---|---|
+| [`ollama-openwebui-on-rented-gpu.ipynb`](ollama-openwebui-on-rented-gpu.ipynb) | Ollama GGUF + KV-cache VRAM estimator, `OLLAMA_FLASH_ATTENTION` / `q8_0` tuning, Open WebUI Docker command & OpenAI-compatible check | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/cloudgpu-app/cloudgpu-notebooks/blob/main/ollama-openwebui-on-rented-gpu.ipynb) |
+| [`wan2-video-comfyui-on-rented-gpu.ipynb`](wan2-video-comfyui-on-rented-gpu.ipynb) | Wan 2.1 / Wan 2.2 (1.3B & 14B) VRAM & 3D VAE decode preflight + headless ComfyUI `VAEDecodeTiled` workflow generator & validator | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/cloudgpu-app/cloudgpu-notebooks/blob/main/wan2-video-comfyui-on-rented-gpu.ipynb) |
 | [`lora-finetune-qwen-on-rented-gpu.ipynb`](lora-finetune-qwen-on-rented-gpu.ipynb) | CPU VRAM preflight estimator + 4-bit QLoRA (`peft` + `trl` + `bitsandbytes`) fine-tuning and adapter artifact check | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/cloudgpu-app/cloudgpu-notebooks/blob/main/lora-finetune-qwen-on-rented-gpu.ipynb) |
 | [`whisper-batch-transcribe-on-rented-gpu.ipynb`](whisper-batch-transcribe-on-rented-gpu.ipynb) | CPU VRAM worker sizing + `faster-whisper` batch audio transcription with VAD and `.srt`/`.json` export | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/cloudgpu-app/cloudgpu-notebooks/blob/main/whisper-batch-transcribe-on-rented-gpu.ipynb) |
 | [`cloudgpu-openai-api-langchain.ipynb`](cloudgpu-openai-api-langchain.ipynb) | Model discovery, streaming chat, and `ChatOpenAI` LangChain calls against `https://cloudgpu.app/v1` | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/cloudgpu-app/cloudgpu-notebooks/blob/main/cloudgpu-openai-api-langchain.ipynb) |
