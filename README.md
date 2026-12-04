@@ -82,3 +82,6 @@ Maintained by the CloudGPU team. Replace placeholder keys with your own environm
 ## License
 
 MIT. See [LICENSE](LICENSE).
+
+- [`gpt-oss-120b-vram-sizing-and-vllm-sglang-on-rented-gpu.ipynb`](gpt-oss-120b-vram-sizing-and-vllm-sglang-on-rented-gpu.ipynb) — H100 / H200 / B200 × `gpt-oss-120b` (117B MoE MXFP4) VRAM + GQA KV-cache preflight and vLLM/SGLang launch commands ([Colab](https://colab.research.google.com/github/cloudgpu-app/cloudgpu-notebooks/blob/main/gpt-oss-120b-vram-sizing-and-vllm-sglang-on-rented-gpu.ipynb) · [VRAM page](https://cloudgpu.app/vram/gpt-oss-120b?utm_source=github&utm_medium=github&utm_campaign=v4))
+- [`zh-gpt-oss-120b-vram-sizing-and-vllm-deploy.ipynb`](zh-gpt-oss-120b-vram-sizing-and-vllm-deploy.ipynb) — 中文版 `gpt-oss-120b` 117B MoE 显存选卡预检与 vLLM/SGLang 部署指南 ([Colab](https://colab.research.google.com/github/cloudgpu-app/cloudgpu-notebooks/blob/main/zh-gpt-oss-120b-vram-sizing-and-vllm-deploy.ipynb) · [显存页](https://cloudgpu.app/zh/vram/gpt-oss-120b?utm_source=github&utm_medium=github&utm_campaign=v4))
