@@ -65,6 +65,8 @@ Runnable Colab/Jupyter notebooks for GPU rentals (LoRA fine-tuning, PyTorch veri
 
 | [`vllm-prefix-caching-and-chunked-prefill-vram-preflight.ipynb`](./vllm-prefix-caching-and-chunked-prefill-vram-preflight.ipynb) | RTX 4090 / RTX 5090 / L40S / A100 80GB / H100 × vLLM Automatic Prefix Caching (APC) & Chunked Prefill VRAM preflight + `vllm serve` command generator | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/cloudgpu-app/cloudgpu-notebooks/blob/main/vllm-prefix-caching-and-chunked-prefill-vram-preflight.ipynb) |
 
+| [`zh-vllm-prefix-caching-and-chunked-prefill-preflight.ipynb`](./zh-vllm-prefix-caching-and-chunked-prefill-preflight.ipynb) | 中文实战：vLLM 自动前缀缓存（APC）与分块预填充显存预检（Qwen3-32B / Llama 3.3 70B）与选卡推荐 | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/cloudgpu-app/cloudgpu-notebooks/blob/main/zh-vllm-prefix-caching-and-chunked-prefill-preflight.ipynb) |
+
 ## Compatible API request preflight
 
 Download `index.html` and open it locally. It inspects a synthetic chat-request body and base URL without sending an API request, fetching a model catalog, loading external scripts, or saving inputs. Never paste a real key or private prompt.
